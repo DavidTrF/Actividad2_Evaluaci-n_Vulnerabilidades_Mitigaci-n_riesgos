@@ -3,7 +3,7 @@ Vagrant.configure("2") do |config|
     ms3.vm.box = "rapid7/metasploitable3-ub1404"
     ms3.vm.box_check_update = false
     ms3.vm.hostname = "metasploitable3-ub"
-    ms3.vm.netwotk "private_network", ip: "192.168.56.101"
+    ms3.vm.network "private_network", ip: "192.168.56.101"
 
     ms3.vm.provider "virtualbox" do |vb|
        vb.name = "Metasploitable3-Ubuntu"
