@@ -4,13 +4,13 @@ TARGET_IP := 192.168.56.101
 
 help: 
       @echo "Commandos disponibles para practica Metaspoitable3:"
-      @echo " make up                   - levanta la VM Metaspoitable3 y los contenedores (attacker y localStack)"
-      @echo " make status               - Verifica conectividad ICMP hacia $(TARGET_IP) y esdao de sercicios"
-      @echo " make  shell-attacker      - Abre una terminal interactiva dentro del contenedor atacante"
-      @echo " make scan                 - Ejecuta escaneo inicial Nmap y guarda evidencia en ./evidencias/raw_scans"
-      @echo " make evidence-hash        - Genera/actualiza hashes SHA-256 de todas las evidencias"
-      @echo " make down                 - Apaga la VM y detiene los contenedores sin destruir datos"
-      @echo " make clean                - Destruye por completo la VM y los contenedores"
+      @echo "  make up                   - levanta la VM Metaspoitable3 y los contenedores (attacker y localStack)"
+      @echo "  make status               - Verifica conectividad ICMP hacia $(TARGET_IP) y esdao de sercicios"
+      @echo "  make  shell-attacker      - Abre una terminal interactiva dentro del contenedor atacante"
+      @echo "  make scan                 - Ejecuta escaneo inicial Nmap y guarda evidencia en ./evidencias/raw_scans"
+      @echo "  make evidence-hash        - Genera/actualiza hashes SHA-256 de todas las evidencias"
+      @echo "  make down                 - Apaga la VM y detiene los contenedores sin destruir datos"
+      @echo "  make clean                - Destruye por completo la VM y los contenedores"
 
 
 up: 
