@@ -1,0 +1,18 @@
+Vagrant.configure("2") do |config|
+  config.vm.define "ms3-ubuntu" do |ms3|
+    ms3.vm.box = "rapid7/metaspoitable3-ub1404"
+    ms3.vm.hostname = "metasploitable3-ub"
+    ms3.vm.netwotk "private_network", ip: "192.168.56.101"
+
+    ms3.vm.provider "virtualbox" do |vb|
+       vb.name = "Metasploitable3-Ubuntu"
+       vb.memory = "2048"
+       vb.cpus = 2
+    end
+
+    ms3.vm-provider "libvirt" do |lv|
+       lv.memory = "2048"
+       lv.cpus = 2
+    end
+  end
+end

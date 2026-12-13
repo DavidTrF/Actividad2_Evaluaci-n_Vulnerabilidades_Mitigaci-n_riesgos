@@ -1,0 +1,13 @@
+.vagrant/
+*.box
+*.vmdk
+*.vdi
+*.ovf
+*.ova
+*.qcow2
+*.img
+#temporales y entornos locales
+__pycache___/
+.pyc
+.env
+*.tmp
