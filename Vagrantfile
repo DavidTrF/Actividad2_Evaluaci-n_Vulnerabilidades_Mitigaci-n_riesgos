@@ -10,7 +10,7 @@ Vagrant.configure("2") do |config|
        vb.cpus = 2
     end
 
-    ms3.vm-provider "libvirt" do |lv|
+    ms3.vm.provider "libvirt" do |lv|
        lv.memory = "2048"
        lv.cpus = 2
     end
