@@ -1,0 +1,15 @@
+
+PLAY [Remediacion de vulnerabilidades criticas en Metasploitable3] *************
+
+TASK [[VULN-01] Deshabilitar modulo mod_copy y bloquear SITE CPFR/CPTO en ProFTPD] ***
+changed: [192.168.56.101]
+
+TASK [[VULN-02] Desactivar listado de directorios en Apache y restringir payroll_app.php] ***
+changed: [192.168.56.101]
+
+TASK [[VULN-03] Eliminar NOPASSWD de sudoers y rotar contraseña debil de vagrant] ***
+changed: [192.168.56.101]
+
+PLAY RECAP *********************************************************************
+192.168.56.101             : ok=3    changed=3    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

@@ -1,0 +1,20 @@
+# Nmap 7.991 scan initiated Mon Dec 14 05:17:01 2026 as: /usr/lib/nmap/nmap -sC -sV -p 21,22,80 -oN /evidencias/raw_scans/nmap_post_remediation.nmap 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.00040s latency).
+
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     ProFTPD 1.3.5
+22/tcp open  ssh     OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   1024 2b:2e:1f:a4:54:26:87:76:12:26:59:58:0d:da:3b:04 (DSA)
+|   2048 c9:ac:70:ef:f8:de:8b:a3:a3:44:ab:3d:32:0a:5c:6a (RSA)
+|   256 c0:49:cc:18:7b:27:a4:07:0d:2a:0d:bb:42:4c:36:17 (ECDSA)
+|_  256 a0:76:f3:76:f8:f0:70:4d:09:ca:e1:10:fd:a9:cc:0a (ED25519)
+80/tcp open  http    Apache httpd 2.4.7
+|_http-title: 403 Forbidden
+|_http-server-header: Apache/2.4.7 (Ubuntu)
+MAC Address: 08:00:27:CC:E2:1A (Oracle VirtualBox virtual NIC)
+Service Info: Host: 127.0.2.1; OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Dec 14 05:17:14 2026 -- 1 IP address (1 host up) scanned in 12.53 seconds

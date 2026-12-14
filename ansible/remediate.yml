@@ -1,0 +1,24 @@
+---
+- name: Remediacion de vulnerabilidades criticas en Metasploitable3
+  hosts: targets
+  gather_facts: no
+  become: yes
+  tasks:
+    - name: "[VULN-01] Deshabilitar modulo mod_copy y bloquear SITE CPFR/CPTO en ProFTPD"
+      raw: |
+        sed -i 's/^LoadModule mod_copy\.c/#LoadModule mod_copy.c/' /etc/proftpd/modules.conf
+        grep -q 'SITE_CPFR' /etc/proftpd/proftpd.conf || printf '\n<Limit SITE_CPFR SITE_CPTO>\n  DenyAll\n</Limit>\n' >> /etc/proftpd/proftpd.conf
+        service proftpd restart
+
+    - name: "[VULN-02] Desactivar listado de directorios en Apache y restringir payroll_app.php"
+      raw: |
+        sed -i 's/Options Indexes FollowSymLinks/Options -Indexes +FollowSymLinks/g' /etc/apache2/apache2.conf
+        chmod 600 /var/www/html/payroll_app.php
+        chown root:root /var/www/html/payroll_app.php
+        service apache2 restart
+
+    - name: "[VULN-03] Eliminar NOPASSWD de sudoers y rotar contraseña debil de vagrant"
+      raw: |
+        sed -i 's/NOPASSWD://g' /etc/sudoers
+        [ -f /etc/sudoers.d/vagrant ] && sed -i 's/NOPASSWD://g' /etc/sudoers.d/vagrant || true
+        echo 'vagrant:SecOps#2026!Hardened' | chpasswd
