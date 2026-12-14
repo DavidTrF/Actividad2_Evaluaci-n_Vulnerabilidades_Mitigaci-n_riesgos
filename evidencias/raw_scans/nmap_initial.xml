@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.991 scan initiated Sun Dec 13 23:52:30 2026 as: /usr/lib/nmap/nmap -sC -sV -p- -T4 -oA /evidencias/raw_scans/nmap_initial 192.168.56.101 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sC -sV -p- -T4 -oA /evidencias/raw_scans/nmap_initial 192.168.56.101" start="1797205950" startstr="Sun Dec 13 23:52:30 2026" version="7.991" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.101" addrtype="ipv4"/>
+<address addr="08:00:27:CC:E2:1A" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1797205950" endtime="1797206065"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.56.101" addrtype="ipv4"/>
+<address addr="08:00:27:CC:E2:1A" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><extraports state="filtered" count="65524">
+<extrareasons reason="no-response" count="65524" proto="tcp" ports="1-20,23-79,81-444,446-630,632-2999,3001-3305,3307-3499,3501-6696,6698-8079,8081-8180,8182-65535"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ftp" product="ProFTPD" version="1.3.5" ostype="Unix" method="probed" conf="10"><cpe>cpe:/a:proftpd:proftpd:1.3.5</cpe></service></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ssh" product="OpenSSH" version="6.6.1p1 Ubuntu 2ubuntu2.13" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:6.6.1p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="ssh-hostkey" output="&#xa;  1024 2b:2e:1f:a4:54:26:87:76:12:26:59:58:0d:da:3b:04 (DSA)&#xa;  2048 c9:ac:70:ef:f8:de:8b:a3:a3:44:ab:3d:32:0a:5c:6a (RSA)&#xa;  256 c0:49:cc:18:7b:27:a4:07:0d:2a:0d:bb:42:4c:36:17 (ECDSA)&#xa;  256 a0:76:f3:76:f8:f0:70:4d:09:ca:e1:10:fd:a9:cc:0a (ED25519)"><table>
+<elem key="type">ssh-dss</elem>
+<elem key="key">AAAAB3NzaC1kc3MAAACBAO0VmQeu9zOETHuLNJw7289ium1MGjwthfAm/FFDdsW8/Xf4qKJXs2jmYlwDIVKRuKOjOa/UMwpTxGS5dyPGuuCOlU5swrXYfH664Y8NLbVIRw38tJoF9i6aQhq4Q2syN8MyCG+pPc1HrEvqX2b7ejTXLo/iEyy3xTEL7aeH7GA3AAAAFQC4XCJ6kJ3IF1AhzVh3LbX4J/WU2wAAAIALyBGVIxdCaFzrtlIXzF9btSBEAc5UQ808GN/ESKzeqKXeydcSR/KfSTo7Aax4Nih+2ObnD4uWHhh4DAUDfFPWG4peYjUokgmKzzyVzYE63DBbFD9y8vlyPmzvNAB3HArrAQRoiFQWZuf2ef5acWF+uFmZRZSzYIzmUsp6ZUgNaQAAAIBDqu91WqY15j743zai/9um0Qr9irygKG2ZN6UFiCpeWauptZ13s0tVGgfZe59gOm1+HWjaJx20/Zei1XTMNZf2EiQIZDFWjLZkf6ZUdHi3yzkz6NKbxAMSAyJmXe2PFHBPoEnGvzk/luuSrNnAJYG1yh+IvHMM3YRKp/HFFsgc3w==</elem>
+<elem key="fingerprint">2b2e1fa454268776122659580dda3b04</elem>
+<elem key="bits">1024</elem>
+</table>
+<table>
+<elem key="type">ssh-rsa</elem>
+<elem key="key">AAAAB3NzaC1yc2EAAAADAQABAAABAQCvspoRpsPpthAcHo5qjj5AtUvvk/2L+3Jv4TJ53ne1B+bo7B/aS9MUvG+mA0B5nj4O/6Rr+7Gw8U4/7CRLWL2MiFHfRkIGUzEXdOFvoqSCq5ix5QBO8ERyS7j9ryll7iCDpms/LeiKf+MTNqFh+LLNNRlU7Xf3k+VC6kP8yybWh+AbCmZ6X5JFUjvmZdNOhzFdhfMYvzFhXokJ9iROV9MHh17BIPkyGKjuvHuSwZ5DuXa/WYLYMrSJ2Wf1ADr8YmUQazJrOnCrneGmgmUMWVycZuWp8yMC/ZwYK+JMC1n7ygy2Yl4QKCFs3VgocA6mJwX89IMcIHIRmcWA4KjTXQjV</elem>
+<elem key="fingerprint">c9ac70eff8de8ba3a344ab3d320a5c6a</elem>
+<elem key="bits">2048</elem>
+</table>
+<table>
+<elem key="type">ecdsa-sha2-nistp256</elem>
+<elem key="key">AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBO2FzSD+kiofezCxH18MaMQL2RcwXUEQzB3kxFZIW9u1oP8iXVM3NPCf/o30YmbjEr48+KUHfxAxVgxnn28IEUg=</elem>
+<elem key="fingerprint">c049cc187b27a4070d2a0dbb424c3617</elem>
+<elem key="bits">256</elem>
+</table>
+<table>
+<elem key="type">ssh-ed25519</elem>
+<elem key="key">AAAAC3NzaC1lZDI1NTE5AAAAIGnTNWyunssDVqb3w9GGBT672JYX2FGIIeoidxxYrGxS</elem>
+<elem key="fingerprint">a076f376f8f0704d09cae110fda9cc0a</elem>
+<elem key="bits">256</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Apache httpd" version="2.4.7" hostname="127.0.1.1" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.7</cpe></service><script id="http-server-header" output="Apache/2.4.7 (Ubuntu)"><elem>Apache/2.4.7 (Ubuntu)</elem>
+</script><script id="http-title" output="Index of /"><elem key="title">Index of /</elem>
+</script><script id="http-ls" output="Volume /&#xa;SIZE  TIME              FILENAME&#xa;-     2020-10-29 19:37  chat/&#xa;-     2011-07-27 20:17  drupal/&#xa;1.7K  2020-10-29 19:37  payroll_app.php&#xa;-     2013-04-08 12:06  phpmyadmin/&#xa;&#xa;"><table key="volumes">
+<table>
+<elem key="volume">/</elem>
+<table key="files">
+<table>
+<elem key="size">-</elem>
+<elem key="filename">chat/</elem>
+<elem key="time">2020-10-29 19:37</elem>
+</table>
+<table>
+<elem key="size">-</elem>
+<elem key="filename">drupal/</elem>
+<elem key="time">2011-07-27 20:17</elem>
+</table>
+<table>
+<elem key="size">1.7K</elem>
+<elem key="filename">payroll_app.php</elem>
+<elem key="time">2020-10-29 19:37</elem>
+</table>
+<table>
+<elem key="size">-</elem>
+<elem key="filename">phpmyadmin/</elem>
+<elem key="time">2013-04-08 12:06</elem>
+</table>
+</table>
+</table>
+</table>
+<table key="total">
+<elem key="bytes">1700</elem>
+<elem key="files">4</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="netbios-ssn" product="Samba smbd" version="4.3.11-Ubuntu" extrainfo="workgroup: WORKGROUP" hostname="UBUNTU" method="probed" conf="10"><cpe>cpe:/a:samba:samba</cpe></service></port>
+<port protocol="tcp" portid="631"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="ipp" product="CUPS" version="1.7" method="probed" conf="10"><cpe>cpe:/a:apple:cups:1.7</cpe></service><script id="http-robots.txt" output="1 disallowed entry &#xa;/"/><script id="http-server-header" output="CUPS/1.7 IPP/2.1"><elem>CUPS/1.7 IPP/2.1</elem>
+</script><script id="http-title" output="Home - CUPS 1.7.2"><elem key="title">Home - CUPS 1.7.2</elem>
+</script><script id="http-methods" output="&#xa;  Potentially risky methods: PUT"><table key="Potentially risky methods">
+<elem>PUT</elem>
+</table>
+</script></port>
+<port protocol="tcp" portid="3000"><state state="closed" reason="reset" reason_ttl="64"/><service name="ppp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="3306"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="mysql" product="MySQL" extrainfo="unauthorized" method="probed" conf="10"><cpe>cpe:/a:mysql:mysql</cpe></service></port>
+<port protocol="tcp" portid="3500"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="WEBrick httpd" version="1.3.1" extrainfo="Ruby 2.3.8 (2018-10-18)" method="probed" conf="10"><cpe>cpe:/a:ruby-lang:ruby:2.3.8</cpe></service><script id="http-title" output="Ruby on Rails: Welcome aboard"><elem key="title">Ruby on Rails: Welcome aboard</elem>
+</script><script id="http-server-header" output="WEBrick/1.3.1 (Ruby/2.3.8/2018-10-18)"><elem>WEBrick/1.3.1 (Ruby/2.3.8/2018-10-18)</elem>
+</script><script id="http-robots.txt" output="1 disallowed entry &#xa;/"/></port>
+<port protocol="tcp" portid="6697"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="irc" product="UnrealIRCd" hostname="irc.TestIRC.net" method="probed" conf="10"><cpe>cpe:/a:unrealircd:unrealircd</cpe></service><script id="irc-info" output="&#xa;  users: 1&#xa;  servers: 1&#xa;  lusers: 1&#xa;  lservers: 0&#xa;  server: irc.TestIRC.net"><elem key="users">1</elem>
+<elem key="servers">1</elem>
+<elem key="lusers">1</elem>
+<elem key="lservers">0</elem>
+<elem key="server">irc.TestIRC.net</elem>
+</script></port>
+<port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="Jetty" version="8.1.7.v20120910" method="probed" conf="10"><cpe>cpe:/a:mortbay:jetty:8.1.7.v20120910</cpe></service><script id="http-title" output="Error 404 - Not Found"><elem key="title">Error 404 - Not Found</elem>
+</script><script id="http-server-header" output="Jetty(8.1.7.v20120910)"><elem>Jetty(8.1.7.v20120910)</elem>
+</script></port>
+<port protocol="tcp" portid="8181"><state state="closed" reason="reset" reason_ttl="64"/><service name="intermapper" method="table" conf="3"/></port>
+</ports>
+<hostscript><script id="smb2-security-mode" output="&#xa;  3.1.1: &#xa;    Message signing enabled but not required"><table key="3.1.1">
+<elem>Message signing enabled but not required</elem>
+</table>
+</script><script id="clock-skew" output="mean: 0s, deviation: 1s, median: 0s"><elem key="stddev">1</elem>
+<elem key="median">0</elem>
+<elem key="count">3</elem>
+<elem key="mean">0</elem>
+</script><script id="smb2-time" output="&#xa;  date: 2026-12-13T23:54:08&#xa;  start_date: N/A"><elem key="date">2026-12-13T23:54:08</elem>
+<elem key="start_date">N/A</elem>
+</script><script id="smb-security-mode" output="&#xa;  account_used: guest&#xa;  authentication_level: user&#xa;  challenge_response: supported&#xa;  message_signing: disabled (dangerous, but default)"><elem key="account_used">guest</elem>
+<elem key="authentication_level">user</elem>
+<elem key="challenge_response">supported</elem>
+<elem key="message_signing">disabled</elem>
+</script><script id="smb-os-discovery" output="&#xa;  OS: Windows 6.1 (Samba 4.3.11-Ubuntu)&#xa;  Computer name: metasploitable3-ub&#xa;  NetBIOS computer name: UBUNTU\x00&#xa;  Domain name: \x00&#xa;  FQDN: metasploitable3-ub&#xa;  System time: 2026-12-13T23:54:06+00:00&#xa;"><elem key="os">Windows 6.1</elem>
+<elem key="lanmanager">Samba 4.3.11-Ubuntu</elem>
+<elem key="server">UBUNTU\x00</elem>
+<elem key="date">2026-12-13T23:54:06+00:00</elem>
+<elem key="fqdn">metasploitable3-ub</elem>
+<elem key="domain_dns">\x00</elem>
+<elem key="workgroup">WORKGROUP\x00</elem>
+</script></hostscript><times srtt="263" rttvar="146" to="100000"/>
+</host>
+<runstats><finished time="1797206065" timestr="Sun Dec 13 23:54:25 2026" summary="Nmap done at Sun Dec 13 23:54:25 2026; 1 IP address (1 host up) scanned in 115.64 seconds" elapsed="115.64" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>
